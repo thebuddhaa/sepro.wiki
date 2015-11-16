@@ -10,7 +10,7 @@ Welcome to the sepro wiki!
 6. Go to the URL which you have setup for the project 
 for e.g. `http://localhost:8000/`
 You should get the home page of the application.
-![Home Page](https://drive.google.com/file/d/0B65c4L73S0ROc1hscE1jSkM0VlU/view?usp=sharing)
+![](https://drive.google.com/file/d/0B65c4L73S0ROc1hscE1jSkM0VlU/view?usp=sharing)
 
 # Features
 
