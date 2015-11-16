@@ -13,3 +13,19 @@ Welcome to the sepro wiki!
 for e.g. 
 > http://localhost:8000/
 You should get the home page of the application.
+
+# Features
+
+## User
+1. **Room Book:** Allow to book the specified room. If available the room will be booked. If not, the request will be sent to a queue.
+2. **Cancel booking:** Cancel an already booked room by the same user. 
+3. **View Rooms:** View already booked rooms. View user's previous room bookings. View the information on the available Rooms.
+
+## Admin
+In addition to above operations, admin can perform following actions.
+1. **Authorize User:** Authorize Registered User.
+2. **Add New Room:** Add a newly constructed room.
+3. **View Current Users:** View the current list of users.
+
+## Guest
+Guest can only register for access to above features.
