@@ -23,6 +23,7 @@ You should get the home page of the application.
 
 ## Admin
 In addition to above operations, admin can perform following actions.
+
 1. **Authorize User:** Authorize Registered User.
 2. **Add New Room:** Add a newly constructed room.
 3. **View Current Users:** View the current list of users.
