@@ -24,7 +24,7 @@ You should get the home page of the application.
 # Features
 
 ## User
-1. **Room Book:** Allow to book the specified room. If available the room will be booked. If not, the request will be sent to a queue.
+1. **Room Book:** Allow to book the room as per the requirements specified by users. If available the room will be booked. If not, the request will be sent to a queue.
 2. **Cancel booking:** Cancel an already booked room by the same user. 
 3. **View Rooms:** View already booked rooms. View user's previous room bookings. View the information on the available Rooms.
 
