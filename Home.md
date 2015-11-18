@@ -10,6 +10,7 @@ sudo apt-get install php5
 sudo apt-get install mysql-server
 sudo apt-get install php5-mysql
 Install some extensions of json, curl, mcrypt to run and download laravel framework.
+
 2. Install Laravel PHP Framework by following the guide at [Laravel Docs](http://laravel.com/docs/5.1/)
 3. Go to the web directory where the code is installed on the server in command prompt/terminal. Run the `php artisan migrate` command to create the database tables
 4. Run the `php artisan db:seed` command to create the default user
