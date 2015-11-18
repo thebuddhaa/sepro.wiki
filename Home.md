@@ -3,6 +3,13 @@ Welcome to the sepro wiki!
 # Installation
 
 1. Install *Apache Web Server >v2.4.9* with *PHP v5.5.x* support, *MySQL >v5.6.17* independently or install Wamp Server v2.5 or later from the [WampServer](http://www.wampserver.com/en/) site. WampServer includes the required packages.
+
+Installation on LAMP Server
+sudo apt-get install apache2
+sudo apt-get install php5
+sudo apt-get install mysql-server
+sudo apt-get install php5-mysql
+Install some extensions of json, curl, mcrypt to run and download laravel framework.
 2. Install Laravel PHP Framework by following the guide at [Laravel Docs](http://laravel.com/docs/5.1/)
 3. Go to the web directory where the code is installed on the server in command prompt/terminal. Run the `php artisan migrate` command to create the database tables
 4. Run the `php artisan db:seed` command to create the default user
@@ -11,6 +18,7 @@ Welcome to the sepro wiki!
 for e.g. `http://localhost:8000/`
 You should get the home page of the application.
 ![](https://drive.google.com/file/d/0B65c4L73S0ROc1hscE1jSkM0VlU/view?usp=sharing)
+7. Edit .env file to set your environment variables and set up Database Credentials.
 
 # Features
 
