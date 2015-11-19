@@ -4,11 +4,12 @@ Welcome to the sepro wiki!
 
 1. Install *Apache Web Server >v2.4.9* with *PHP v5.5.x* support, *MySQL >v5.6.17* independently or install Wamp Server v2.5 or later from the [WampServer](http://www.wampserver.com/en/) site. WampServer includes the required packages.
 
-Installation on LAMP Server
-sudo apt-get install apache2
-sudo apt-get install php5
-sudo apt-get install mysql-server
-sudo apt-get install php5-mysql
+Manual Install of LAMP 
+  * `sudo apt-get install apache2`
+  * `sudo apt-get install php5`
+  * `sudo apt-get install mysql-server`
+  * `sudo apt-get install php5-mysql`
+
 Install some extensions of json, curl, mcrypt to run and download laravel framework.
 
 2. Install Composer from [Composer site](http://getcomposer.org/) by following this [Tutorial](https://getcomposer.org/doc/00-intro.md)
