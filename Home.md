@@ -11,7 +11,12 @@ sudo apt-get install mysql-server
 sudo apt-get install php5-mysql
 Install some extensions of json, curl, mcrypt to run and download laravel framework.
 
-2. Install Laravel PHP Framework by following the guide at [Laravel Docs](http://laravel.com/docs/5.1/)
+2. Install Composer from [Composer site](http://getcomposer.org/) by following this [Tutorial](https://getcomposer.org/doc/00-intro.md)
+3. Install Laravel PHP Framework by following the guide at [Laravel Docs](http://laravel.com/docs/5.1/)
+  * Some other packages to install using composer(Command: composer: 
+    * laravelcollective/html,
+    * reportico/laravel-reportico
+        
 3. Go to the web directory where the code is installed on the server in command prompt/terminal. Run the `php artisan migrate` command to create the database tables
 4. Run the `php artisan db:seed` command to create the default user
 5. To setup the Room Information, run the *room_info.sql* SQL script in `/public/init.scripts` directory. 
