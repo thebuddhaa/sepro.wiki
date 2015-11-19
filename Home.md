@@ -17,14 +17,14 @@ Install some extensions of json, curl, mcrypt to run and download laravel framew
     * laravelcollective/html,
     * reportico/laravel-reportico
         
-3. Go to the web directory where the code is installed on the server in command prompt/terminal. Run the `php artisan migrate` command to create the database tables
-4. Run the `php artisan db:seed` command to create the default user
-5. To setup the Room Information, run the *room_info.sql* SQL script in `/public/init.scripts` directory. 
-6. Go to the URL which you have setup for the project 
+4. Go to the web directory where the code is installed on the server in command prompt/terminal. Run the `php artisan migrate` command to create the database tables
+5. Edit `.env` file to set your environment variables and set up Database Credentials.
+6. Run the `php artisan db:seed` command to create the default user
+7. To setup the Room Information, run the *room_info.sql* SQL script in `/public/init.scripts` directory. 
+8. Go to the URL which you have setup for the project 
 for e.g. `http://localhost:8000/`
 You should get the home page of the application.
 ![](https://drive.google.com/file/d/0B65c4L73S0ROc1hscE1jSkM0VlU/view?usp=sharing)
-7. Edit `.env` file to set your environment variables and set up Database Credentials.
 
 # Features
 
