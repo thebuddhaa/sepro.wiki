@@ -24,7 +24,7 @@ Install some extensions of json, curl, mcrypt to run and download laravel framew
 for e.g. `http://localhost:8000/`
 You should get the home page of the application.
 ![](https://drive.google.com/file/d/0B65c4L73S0ROc1hscE1jSkM0VlU/view?usp=sharing)
-7. Edit .env file to set your environment variables and set up Database Credentials.
+7. Edit `.env` file to set your environment variables and set up Database Credentials.
 
 # Features
 
